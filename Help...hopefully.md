@@ -1,0 +1,1 @@
+I asked the rest of the Golden Rain team(Team Dream) if they would help. Now I’m waiting for a reply.
